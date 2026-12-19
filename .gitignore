@@ -1,0 +1,11 @@
+# Player data and test output stay local.
+data/
+*.log
+test/*-test.png
+.workbuddy-ai/
+backup*/
+node_modules/
+.env
+.env.*
+!.env.example
+*.tmp
